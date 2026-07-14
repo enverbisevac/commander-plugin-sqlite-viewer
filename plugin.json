@@ -1,0 +1,18 @@
+{
+  "name": "sqlite-viewer",
+  "version": "1.0.0",
+  "protocol": 1,
+  "description": "Preview SQLite databases as browsable tables in Quick View and the F3 viewer.",
+  "exec": ["python3", "./sqlite_viewer.py"],
+  "runtime": { "kind": "python" },
+  "capabilities": {
+    "viewer": {
+      "extensions": ["sqlite", "sqlite3", "db", "db3"],
+      "priority": 50
+    }
+  },
+  "platforms": ["macos", "linux", "windows"],
+  "publisher": "Commander Community",
+  "homepage": "https://github.com/enverbisevac/commander-plugin-sqlite-viewer",
+  "license": "MIT"
+}
